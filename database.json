@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "name": "ChatGPT",
+        "category": "LLM",
+        "description": "Conversational AI by OpenAI"
+    },
+    {
+        "id": 2,
+        "name": "Midjourney",
+        "category": "Image Generation",
+        "description": "Text to image model"
+    },
+    {
+        "id": 3,
+        "name": "Claude",
+        "category": "LLM",
+        "description": "An advanced model by Anthropic"
+    }
+]
